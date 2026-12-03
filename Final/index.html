@@ -1,0 +1,113 @@
+
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Phone Number Generator</title>
+
+    <link rel="stylesheet" href="style.css">
+
+    <!-- Google Fonts -->
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+
+<link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,400..900;1,400..900&family=Redaction+35:ital,wght@0,400;0,700;1,400&display=swap" rel="stylesheet">
+
+</head>
+
+<body>
+
+    <main class="container">
+
+        <!-- Page Header -->
+        <header class="header">
+            <h1>Phone Number Generator</h1>
+            <p>Create your own unique phone number.</p>
+        </header>
+
+
+        <!-- Phone Number Generator -->
+        <section class="generator-section" aria-labelledby="generator-heading">
+
+            <h2 id="generator-heading">Generate Your Phone Number</h2>
+
+            <p class="instructions">
+                Click start to begin generating your phone number.
+                Click stop to lock each digit one at a time.
+            </p>
+
+
+            <form class="generator-form">
+
+                <!-- Start and Stop Buttons -->
+                <fieldset class="control-buttons">
+
+                    <legend>Generator Controls</legend>
+
+                    <button type="button" class="button start-button">
+                        Click to Start
+                    </button>
+
+                    <button type="button" class="button stop-button">
+                        Click to Stop
+                    </button>
+
+                </fieldset>
+
+
+                <!-- Phone Number Display -->
+                <fieldset class="number-section">
+
+                    <legend>Your Phone Number</legend>
+
+                    <div class="number-container">
+
+                        <output class="digit" aria-label="Digit 1">0</output>
+                        <output class="digit" aria-label="Digit 2">0</output>
+                        <output class="digit" aria-label="Digit 3">0</output>
+                        <output class="digit" aria-label="Digit 4">0</output>
+                        <output class="digit" aria-label="Digit 5">0</output>
+                        <output class="digit" aria-label="Digit 6">0</output>
+                        <output class="digit" aria-label="Digit 7">0</output>
+                        <output class="digit" aria-label="Digit 8">0</output>
+                        <output class="digit" aria-label="Digit 9">0</output>
+                        <output class="digit" aria-label="Digit 10">0</output>
+
+                    </div>
+
+                    <p class="number-hint">
+                        Each stop locks one digit. Continue until all 10 digits are locked.
+                    </p>
+
+                </fieldset>
+
+
+                <!-- Enter Button -->
+                <div class="enter-container">
+
+                    <button type="button" class="button enter-button">
+                        Enter
+                    </button>
+
+                </div>
+
+            </form>
+
+        </section>
+
+
+        <!-- Page Footer -->
+        <footer class="footer">
+            <p>Created by Student</p>
+        </footer>
+
+    </main>
+
+</body>
+
+</html>
+
+
